@@ -1,9 +1,9 @@
 {
     "meta": {
-        "patch": "16.21",
+        "patch": "16.22",
         "source": "mobalytics-gql+cdragon",
-        "generatedAt": "2026-10-21T00:06:09.197Z",
-        "buildHash": "moba-modes-1792541169197",
+        "generatedAt": "2026-11-04T00:05:21.293Z",
+        "buildHash": "moba-modes-1793750721293",
         "stats": {
             "champions": 173,
             "aramBuilds": 173,
@@ -47,10 +47,10 @@
                 "Legend: Haste",
                 "Last Stand"
             ],
-            "secondaryTree": "Resolve",
+            "secondaryTree": "Domination",
             "secondarySlots": [
-                "Bone Plating",
-                "Revitalize"
+                "Taste of Blood",
+                "Treasure Hunter"
             ],
             "statShards": [
                 "Adaptive Force",
@@ -69,10 +69,10 @@
                 "Legend: Haste",
                 "Last Stand"
             ],
-            "secondaryTree": "Domination",
+            "secondaryTree": "Resolve",
             "secondarySlots": [
-                "Taste of Blood",
-                "Treasure Hunter"
+                "Bone Plating",
+                "Revitalize"
             ],
             "statShards": [
                 "Adaptive Force",
@@ -196,6 +196,28 @@
             "label": "DAMAGE",
             "primaryTree": "Precision",
             "primaryKeystone": "Press the Attack",
+            "primarySlots": [
+                "Presence of Mind",
+                "Legend: Alacrity",
+                "Coup de Grace"
+            ],
+            "secondaryTree": "Domination",
+            "secondarySlots": [
+                "Taste of Blood",
+                "Treasure Hunter"
+            ],
+            "statShards": [
+                "Attack Speed",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
+        "Akshan_ARAM_MAYHEM_SAFETY": {
+            "championId": "Akshan",
+            "role": "ARAM_MAYHEM",
+            "label": "SAFETY",
+            "primaryTree": "Precision",
+            "primaryKeystone": "Lethal Tempo",
             "primarySlots": [
                 "Presence of Mind",
                 "Legend: Alacrity",
@@ -454,6 +476,28 @@
                 "Health Scaling"
             ]
         },
+        "Anivia_ARAM_MAYHEM_SAFETY": {
+            "championId": "Anivia",
+            "role": "ARAM_MAYHEM",
+            "label": "SAFETY",
+            "primaryTree": "Sorcery",
+            "primaryKeystone": "Arcane Comet",
+            "primarySlots": [
+                "Manaflow Band",
+                "Transcendence",
+                "Scorch"
+            ],
+            "secondaryTree": "Precision",
+            "secondarySlots": [
+                "Coup de Grace",
+                "Presence of Mind"
+            ],
+            "statShards": [
+                "Adaptive Force",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
         "Anivia_ARAM_MAYHEM_UTILITY": {
             "championId": "Anivia",
             "role": "ARAM_MAYHEM",
@@ -564,6 +608,28 @@
                 "Health Scaling"
             ]
         },
+        "Aphelios_ARAM_MAYHEM_SAFETY": {
+            "championId": "Aphelios",
+            "role": "ARAM_MAYHEM",
+            "label": "SAFETY",
+            "primaryTree": "Precision",
+            "primaryKeystone": "Press the Attack",
+            "primarySlots": [
+                "Presence of Mind",
+                "Legend: Bloodline",
+                "Coup de Grace"
+            ],
+            "secondaryTree": "Domination",
+            "secondarySlots": [
+                "Taste of Blood",
+                "Treasure Hunter"
+            ],
+            "statShards": [
+                "Attack Speed",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
         "Aphelios_ARAM_MAYHEM_UTILITY": {
             "championId": "Aphelios",
             "role": "ARAM_MAYHEM",
@@ -608,10 +674,10 @@
                 "Health Scaling"
             ]
         },
-        "Ashe_ARAM_MAYHEM_UTILITY": {
+        "Ashe_ARAM_MAYHEM_SAFETY": {
             "championId": "Ashe",
             "role": "ARAM_MAYHEM",
-            "label": "UTILITY",
+            "label": "SAFETY",
             "primaryTree": "Sorcery",
             "primaryKeystone": "Arcane Comet",
             "primarySlots": [
@@ -626,6 +692,28 @@
             ],
             "statShards": [
                 "Adaptive Force",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
+        "Ashe_ARAM_MAYHEM_UTILITY": {
+            "championId": "Ashe",
+            "role": "ARAM_MAYHEM",
+            "label": "UTILITY",
+            "primaryTree": "Precision",
+            "primaryKeystone": "Lethal Tempo",
+            "primarySlots": [
+                "Presence of Mind",
+                "Legend: Bloodline",
+                "Coup de Grace"
+            ],
+            "secondaryTree": "Inspiration",
+            "secondarySlots": [
+                "Approach Velocity",
+                "Biscuit Delivery"
+            ],
+            "statShards": [
+                "Attack Speed",
                 "Adaptive Force",
                 "Health Scaling"
             ]
@@ -703,14 +791,14 @@
             "primaryTree": "Domination",
             "primaryKeystone": "Electrocute",
             "primarySlots": [
-                "Cheap Shot",
+                "Sudden Impact",
                 "Grisly Mementos",
                 "Ultimate Hunter"
             ],
-            "secondaryTree": "Precision",
+            "secondaryTree": "Sorcery",
             "secondarySlots": [
-                "Coup de Grace",
-                "Presence of Mind"
+                "Manaflow Band",
+                "Transcendence"
             ],
             "statShards": [
                 "Adaptive Force",
@@ -876,20 +964,20 @@
             "championId": "Bard",
             "role": "ARAM_MAYHEM",
             "label": "UTILITY",
-            "primaryTree": "Precision",
-            "primaryKeystone": "Press the Attack",
+            "primaryTree": "Domination",
+            "primaryKeystone": "Electrocute",
             "primarySlots": [
-                "Triumph",
-                "Legend: Alacrity",
-                "Coup de Grace"
-            ],
-            "secondaryTree": "Domination",
-            "secondarySlots": [
                 "Taste of Blood",
+                "Grisly Mementos",
                 "Treasure Hunter"
             ],
+            "secondaryTree": "Precision",
+            "secondarySlots": [
+                "Coup de Grace",
+                "Triumph"
+            ],
             "statShards": [
-                "Attack Speed",
+                "Adaptive Force",
                 "Adaptive Force",
                 "Health Scaling"
             ]
@@ -1055,14 +1143,14 @@
             "primaryTree": "Sorcery",
             "primaryKeystone": "Deathfire Touch",
             "primarySlots": [
-                "Axiom Arcanist",
+                "Manaflow Band",
                 "Transcendence",
-                "Gathering Storm"
+                "Scorch"
             ],
             "secondaryTree": "Precision",
             "secondarySlots": [
-                "Presence of Mind",
-                "Legend: Haste"
+                "Coup de Grace",
+                "Presence of Mind"
             ],
             "statShards": [
                 "Adaptive Force",
@@ -1224,10 +1312,10 @@
                 "Health Scaling"
             ]
         },
-        "Caitlyn_ARAM_MAYHEM_UTILITY": {
+        "Caitlyn_ARAM_MAYHEM_SAFETY": {
             "championId": "Caitlyn",
             "role": "ARAM_MAYHEM",
-            "label": "UTILITY",
+            "label": "SAFETY",
             "primaryTree": "Precision",
             "primaryKeystone": "Press the Attack",
             "primarySlots": [
@@ -1239,6 +1327,28 @@
             "secondarySlots": [
                 "Taste of Blood",
                 "Treasure Hunter"
+            ],
+            "statShards": [
+                "Attack Speed",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
+        "Caitlyn_ARAM_MAYHEM_UTILITY": {
+            "championId": "Caitlyn",
+            "role": "ARAM_MAYHEM",
+            "label": "UTILITY",
+            "primaryTree": "Domination",
+            "primaryKeystone": "Dark Harvest",
+            "primarySlots": [
+                "Cheap Shot",
+                "Grisly Mementos",
+                "Ultimate Hunter"
+            ],
+            "secondaryTree": "Precision",
+            "secondarySlots": [
+                "Coup de Grace",
+                "Presence of Mind"
             ],
             "statShards": [
                 "Attack Speed",
@@ -1261,6 +1371,28 @@
             "secondarySlots": [
                 "Overgrowth",
                 "Shield Bash"
+            ],
+            "statShards": [
+                "Attack Speed",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
+        "Camille_ARAM_MAYHEM_SAFETY": {
+            "championId": "Camille",
+            "role": "ARAM_MAYHEM",
+            "label": "SAFETY",
+            "primaryTree": "Resolve",
+            "primaryKeystone": "Grasp of the Undying",
+            "primarySlots": [
+                "Shield Bash",
+                "Conditioning",
+                "Overgrowth"
+            ],
+            "secondaryTree": "Precision",
+            "secondarySlots": [
+                "Legend: Haste",
+                "Triumph"
             ],
             "statShards": [
                 "Attack Speed",
@@ -1444,28 +1576,6 @@
                 "Health Scaling"
             ]
         },
-        "Corki_ARAM_MAYHEM_SAFETY": {
-            "championId": "Corki",
-            "role": "ARAM_MAYHEM",
-            "label": "SAFETY",
-            "primaryTree": "Domination",
-            "primaryKeystone": "Hail of Blades",
-            "primarySlots": [
-                "Taste of Blood",
-                "Grisly Mementos",
-                "Treasure Hunter"
-            ],
-            "secondaryTree": "Precision",
-            "secondarySlots": [
-                "Coup de Grace",
-                "Presence of Mind"
-            ],
-            "statShards": [
-                "Attack Speed",
-                "Adaptive Force",
-                "Health Scaling"
-            ]
-        },
         "Corki_ARAM_MAYHEM_UTILITY": {
             "championId": "Corki",
             "role": "ARAM_MAYHEM",
@@ -1510,28 +1620,6 @@
                 "Health Scaling"
             ]
         },
-        "Darius_ARAM_MAYHEM_SAFETY": {
-            "championId": "Darius",
-            "role": "ARAM_MAYHEM",
-            "label": "SAFETY",
-            "primaryTree": "Precision",
-            "primaryKeystone": "Conqueror",
-            "primarySlots": [
-                "Triumph",
-                "Legend: Haste",
-                "Last Stand"
-            ],
-            "secondaryTree": "Resolve",
-            "secondarySlots": [
-                "Bone Plating",
-                "Unflinching"
-            ],
-            "statShards": [
-                "Attack Speed",
-                "Adaptive Force",
-                "Health Scaling"
-            ]
-        },
         "Darius_ARAM_MAYHEM_UTILITY": {
             "championId": "Darius",
             "role": "ARAM_MAYHEM",
@@ -1543,10 +1631,10 @@
                 "Legend: Haste",
                 "Last Stand"
             ],
-            "secondaryTree": "Domination",
+            "secondaryTree": "Resolve",
             "secondarySlots": [
-                "Taste of Blood",
-                "Treasure Hunter"
+                "Bone Plating",
+                "Unflinching"
             ],
             "statShards": [
                 "Attack Speed",
@@ -1569,6 +1657,28 @@
             "secondarySlots": [
                 "Coup de Grace",
                 "Presence of Mind"
+            ],
+            "statShards": [
+                "Adaptive Force",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
+        "Diana_ARAM_MAYHEM_SAFETY": {
+            "championId": "Diana",
+            "role": "ARAM_MAYHEM",
+            "label": "SAFETY",
+            "primaryTree": "Precision",
+            "primaryKeystone": "Conqueror",
+            "primarySlots": [
+                "Triumph",
+                "Legend: Haste",
+                "Last Stand"
+            ],
+            "secondaryTree": "Domination",
+            "secondarySlots": [
+                "Sudden Impact",
+                "Treasure Hunter"
             ],
             "statShards": [
                 "Adaptive Force",
@@ -1624,28 +1734,6 @@
             "championId": "Draven",
             "role": "ARAM_MAYHEM",
             "label": "SAFETY",
-            "primaryTree": "Domination",
-            "primaryKeystone": "Hail of Blades",
-            "primarySlots": [
-                "Taste of Blood",
-                "Grisly Mementos",
-                "Treasure Hunter"
-            ],
-            "secondaryTree": "Precision",
-            "secondarySlots": [
-                "Legend: Bloodline",
-                "Presence of Mind"
-            ],
-            "statShards": [
-                "Attack Speed",
-                "Adaptive Force",
-                "Health Scaling"
-            ]
-        },
-        "Draven_ARAM_MAYHEM_UTILITY": {
-            "championId": "Draven",
-            "role": "ARAM_MAYHEM",
-            "label": "UTILITY",
             "primaryTree": "Precision",
             "primaryKeystone": "Press the Attack",
             "primarySlots": [
@@ -1657,6 +1745,28 @@
             "secondarySlots": [
                 "Taste of Blood",
                 "Treasure Hunter"
+            ],
+            "statShards": [
+                "Attack Speed",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
+        "Draven_ARAM_MAYHEM_UTILITY": {
+            "championId": "Draven",
+            "role": "ARAM_MAYHEM",
+            "label": "UTILITY",
+            "primaryTree": "Domination",
+            "primaryKeystone": "Hail of Blades",
+            "primarySlots": [
+                "Taste of Blood",
+                "Grisly Mementos",
+                "Treasure Hunter"
+            ],
+            "secondaryTree": "Precision",
+            "secondarySlots": [
+                "Legend: Bloodline",
+                "Presence of Mind"
             ],
             "statShards": [
                 "Attack Speed",
@@ -1800,17 +1910,17 @@
             "championId": "Elise",
             "role": "ARAM_MAYHEM",
             "label": "SAFETY",
-            "primaryTree": "Domination",
-            "primaryKeystone": "Dark Harvest",
+            "primaryTree": "Sorcery",
+            "primaryKeystone": "Arcane Comet",
             "primarySlots": [
-                "Cheap Shot",
-                "Grisly Mementos",
-                "Treasure Hunter"
-            ],
-            "secondaryTree": "Sorcery",
-            "secondarySlots": [
                 "Manaflow Band",
-                "Transcendence"
+                "Transcendence",
+                "Scorch"
+            ],
+            "secondaryTree": "Precision",
+            "secondarySlots": [
+                "Coup de Grace",
+                "Presence of Mind"
             ],
             "statShards": [
                 "Adaptive Force",
@@ -1822,12 +1932,12 @@
             "championId": "Elise",
             "role": "ARAM_MAYHEM",
             "label": "UTILITY",
-            "primaryTree": "Sorcery",
-            "primaryKeystone": "Arcane Comet",
+            "primaryTree": "Domination",
+            "primaryKeystone": "Dark Harvest",
             "primarySlots": [
-                "Manaflow Band",
-                "Transcendence",
-                "Scorch"
+                "Cheap Shot",
+                "Grisly Mementos",
+                "Treasure Hunter"
             ],
             "secondaryTree": "Precision",
             "secondarySlots": [
@@ -1961,10 +2071,10 @@
                 "Legend: Bloodline",
                 "Coup de Grace"
             ],
-            "secondaryTree": "Sorcery",
+            "secondaryTree": "Domination",
             "secondarySlots": [
-                "Manaflow Band",
-                "Transcendence"
+                "Taste of Blood",
+                "Treasure Hunter"
             ],
             "statShards": [
                 "Attack Speed",
@@ -2020,17 +2130,17 @@
             "championId": "Fiddlesticks",
             "role": "ARAM_MAYHEM",
             "label": "UTILITY",
-            "primaryTree": "Inspiration",
-            "primaryKeystone": "First Strike",
+            "primaryTree": "Domination",
+            "primaryKeystone": "Dark Harvest",
             "primarySlots": [
-                "Cash Back",
-                "Time Warp Tonic",
-                "Cosmic Insight"
-            ],
-            "secondaryTree": "Domination",
-            "secondarySlots": [
                 "Cheap Shot",
+                "Grisly Mementos",
                 "Ultimate Hunter"
+            ],
+            "secondaryTree": "Sorcery",
+            "secondarySlots": [
+                "Gathering Storm",
+                "Transcendence"
             ],
             "statShards": [
                 "Adaptive Force",
@@ -2087,11 +2197,11 @@
             "role": "ARAM_MAYHEM",
             "label": "DAMAGE",
             "primaryTree": "Domination",
-            "primaryKeystone": "Dark Harvest",
+            "primaryKeystone": "Electrocute",
             "primarySlots": [
                 "Sudden Impact",
                 "Grisly Mementos",
-                "Ultimate Hunter"
+                "Treasure Hunter"
             ],
             "secondaryTree": "Precision",
             "secondarySlots": [
@@ -2109,11 +2219,11 @@
             "role": "ARAM_MAYHEM",
             "label": "SAFETY",
             "primaryTree": "Domination",
-            "primaryKeystone": "Electrocute",
+            "primaryKeystone": "Dark Harvest",
             "primarySlots": [
                 "Sudden Impact",
                 "Grisly Mementos",
-                "Treasure Hunter"
+                "Ultimate Hunter"
             ],
             "secondaryTree": "Precision",
             "secondarySlots": [
@@ -2152,28 +2262,6 @@
             "championId": "Galio",
             "role": "ARAM_MAYHEM",
             "label": "DAMAGE",
-            "primaryTree": "Resolve",
-            "primaryKeystone": "Aftershock",
-            "primarySlots": [
-                "Font of Life",
-                "Conditioning",
-                "Overgrowth"
-            ],
-            "secondaryTree": "Precision",
-            "secondarySlots": [
-                "Legend: Haste",
-                "Triumph"
-            ],
-            "statShards": [
-                "Ability Haste",
-                "Health Scaling",
-                "Health Scaling"
-            ]
-        },
-        "Galio_ARAM_MAYHEM_SAFETY": {
-            "championId": "Galio",
-            "role": "ARAM_MAYHEM",
-            "label": "SAFETY",
             "primaryTree": "Resolve",
             "primaryKeystone": "Aftershock",
             "primarySlots": [
@@ -2262,17 +2350,17 @@
             "championId": "Gangplank",
             "role": "ARAM_MAYHEM",
             "label": "UTILITY",
-            "primaryTree": "Domination",
-            "primaryKeystone": "Dark Harvest",
+            "primaryTree": "Inspiration",
+            "primaryKeystone": "First Strike",
             "primarySlots": [
-                "Cheap Shot",
-                "Grisly Mementos",
-                "Ultimate Hunter"
+                "Magical Footwear",
+                "Time Warp Tonic",
+                "Cosmic Insight"
             ],
-            "secondaryTree": "Precision",
+            "secondaryTree": "Domination",
             "secondarySlots": [
-                "Coup de Grace",
-                "Presence of Mind"
+                "Taste of Blood",
+                "Treasure Hunter"
             ],
             "statShards": [
                 "Adaptive Force",
@@ -2368,10 +2456,10 @@
                 "Health Scaling"
             ]
         },
-        "Gnar_ARAM_MAYHEM_UTILITY": {
+        "Gnar_ARAM_MAYHEM_SAFETY": {
             "championId": "Gnar",
             "role": "ARAM_MAYHEM",
-            "label": "UTILITY",
+            "label": "SAFETY",
             "primaryTree": "Resolve",
             "primaryKeystone": "Grasp of the Undying",
             "primarySlots": [
@@ -2383,6 +2471,28 @@
             "secondarySlots": [
                 "Legend: Haste",
                 "Triumph"
+            ],
+            "statShards": [
+                "Attack Speed",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
+        "Gnar_ARAM_MAYHEM_UTILITY": {
+            "championId": "Gnar",
+            "role": "ARAM_MAYHEM",
+            "label": "UTILITY",
+            "primaryTree": "Precision",
+            "primaryKeystone": "Fleet Footwork",
+            "primarySlots": [
+                "Triumph",
+                "Legend: Alacrity",
+                "Last Stand"
+            ],
+            "secondaryTree": "Resolve",
+            "secondarySlots": [
+                "Conditioning",
+                "Overgrowth"
             ],
             "statShards": [
                 "Attack Speed",
@@ -2405,28 +2515,6 @@
             "secondarySlots": [
                 "Manaflow Band",
                 "Transcendence"
-            ],
-            "statShards": [
-                "Adaptive Force",
-                "Adaptive Force",
-                "Health Scaling"
-            ]
-        },
-        "Gragas_ARAM_MAYHEM_SAFETY": {
-            "championId": "Gragas",
-            "role": "ARAM_MAYHEM",
-            "label": "SAFETY",
-            "primaryTree": "Resolve",
-            "primaryKeystone": "Grasp of the Undying",
-            "primarySlots": [
-                "Font of Life",
-                "Conditioning",
-                "Overgrowth"
-            ],
-            "secondaryTree": "Precision",
-            "secondarySlots": [
-                "Legend: Haste",
-                "Presence of Mind"
             ],
             "statShards": [
                 "Adaptive Force",
@@ -2471,6 +2559,28 @@
             "secondarySlots": [
                 "Coup de Grace",
                 "Triumph"
+            ],
+            "statShards": [
+                "Attack Speed",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
+        "Graves_ARAM_MAYHEM_SAFETY": {
+            "championId": "Graves",
+            "role": "ARAM_MAYHEM",
+            "label": "SAFETY",
+            "primaryTree": "Precision",
+            "primaryKeystone": "Fleet Footwork",
+            "primarySlots": [
+                "Triumph",
+                "Legend: Alacrity",
+                "Coup de Grace"
+            ],
+            "secondaryTree": "Domination",
+            "secondarySlots": [
+                "Taste of Blood",
+                "Treasure Hunter"
             ],
             "statShards": [
                 "Attack Speed",
@@ -2725,19 +2835,19 @@
             "role": "ARAM_MAYHEM",
             "label": "UTILITY",
             "primaryTree": "Sorcery",
-            "primaryKeystone": "Deathfire Touch",
+            "primaryKeystone": "Arcane Comet",
             "primarySlots": [
-                "Axiom Arcanist",
+                "Manaflow Band",
                 "Transcendence",
                 "Scorch"
             ],
-            "secondaryTree": "Precision",
+            "secondaryTree": "Inspiration",
             "secondarySlots": [
-                "Legend: Haste",
-                "Cut Down"
+                "Biscuit Delivery",
+                "Cosmic Insight"
             ],
             "statShards": [
-                "Adaptive Force",
+                "Ability Haste",
                 "Adaptive Force",
                 "Health Scaling"
             ]
@@ -2768,17 +2878,17 @@
             "championId": "Illaoi",
             "role": "ARAM_MAYHEM",
             "label": "UTILITY",
-            "primaryTree": "Precision",
-            "primaryKeystone": "Conqueror",
+            "primaryTree": "Resolve",
+            "primaryKeystone": "Grasp of the Undying",
             "primarySlots": [
-                "Presence of Mind",
-                "Legend: Haste",
-                "Last Stand"
-            ],
-            "secondaryTree": "Resolve",
-            "secondarySlots": [
+                "Demolish",
                 "Conditioning",
-                "Revitalize"
+                "Overgrowth"
+            ],
+            "secondaryTree": "Precision",
+            "secondarySlots": [
+                "Legend: Haste",
+                "Triumph"
             ],
             "statShards": [
                 "Adaptive Force",
@@ -3248,6 +3358,28 @@
                 "Health Scaling"
             ]
         },
+        "Jinx_ARAM_MAYHEM_SAFETY": {
+            "championId": "Jinx",
+            "role": "ARAM_MAYHEM",
+            "label": "SAFETY",
+            "primaryTree": "Precision",
+            "primaryKeystone": "Lethal Tempo",
+            "primarySlots": [
+                "Presence of Mind",
+                "Legend: Bloodline",
+                "Coup de Grace"
+            ],
+            "secondaryTree": "Domination",
+            "secondarySlots": [
+                "Taste of Blood",
+                "Treasure Hunter"
+            ],
+            "statShards": [
+                "Attack Speed",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
         "Jinx_ARAM_MAYHEM_UTILITY": {
             "championId": "Jinx",
             "role": "ARAM_MAYHEM",
@@ -3512,10 +3644,10 @@
                 "Health Scaling"
             ]
         },
-        "Kassadin_ARAM_MAYHEM_UTILITY": {
+        "Kassadin_ARAM_MAYHEM_SAFETY": {
             "championId": "Kassadin",
             "role": "ARAM_MAYHEM",
-            "label": "UTILITY",
+            "label": "SAFETY",
             "primaryTree": "Domination",
             "primaryKeystone": "Electrocute",
             "primarySlots": [
@@ -3527,6 +3659,28 @@
             "secondarySlots": [
                 "Coup de Grace",
                 "Presence of Mind"
+            ],
+            "statShards": [
+                "Adaptive Force",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
+        "Kassadin_ARAM_MAYHEM_UTILITY": {
+            "championId": "Kassadin",
+            "role": "ARAM_MAYHEM",
+            "label": "UTILITY",
+            "primaryTree": "Precision",
+            "primaryKeystone": "Conqueror",
+            "primarySlots": [
+                "Presence of Mind",
+                "Legend: Haste",
+                "Coup de Grace"
+            ],
+            "secondaryTree": "Domination",
+            "secondarySlots": [
+                "Sudden Impact",
+                "Ultimate Hunter"
             ],
             "statShards": [
                 "Adaptive Force",
@@ -3582,17 +3736,17 @@
             "championId": "Katarina",
             "role": "ARAM_MAYHEM",
             "label": "UTILITY",
-            "primaryTree": "Precision",
-            "primaryKeystone": "Conqueror",
+            "primaryTree": "Domination",
+            "primaryKeystone": "Electrocute",
             "primarySlots": [
-                "Triumph",
-                "Legend: Haste",
-                "Coup de Grace"
-            ],
-            "secondaryTree": "Domination",
-            "secondarySlots": [
                 "Sudden Impact",
-                "Treasure Hunter"
+                "Grisly Mementos",
+                "Relentless Hunter"
+            ],
+            "secondaryTree": "Precision",
+            "secondarySlots": [
+                "Coup de Grace",
+                "Triumph"
             ],
             "statShards": [
                 "Adaptive Force",
@@ -3677,10 +3831,10 @@
                 "Legend: Haste",
                 "Last Stand"
             ],
-            "secondaryTree": "Domination",
+            "secondaryTree": "Resolve",
             "secondarySlots": [
-                "Taste of Blood",
-                "Treasure Hunter"
+                "Conditioning",
+                "Revitalize"
             ],
             "statShards": [
                 "Adaptive Force",
@@ -4150,6 +4304,28 @@
                 "Health Scaling"
             ]
         },
+        "LeeSin_ARAM_MAYHEM_SAFETY": {
+            "championId": "LeeSin",
+            "role": "ARAM_MAYHEM",
+            "label": "SAFETY",
+            "primaryTree": "Precision",
+            "primaryKeystone": "Conqueror",
+            "primarySlots": [
+                "Triumph",
+                "Legend: Alacrity",
+                "Coup de Grace"
+            ],
+            "secondaryTree": "Domination",
+            "secondarySlots": [
+                "Taste of Blood",
+                "Treasure Hunter"
+            ],
+            "statShards": [
+                "Attack Speed",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
         "LeeSin_ARAM_MAYHEM_UTILITY": {
             "championId": "LeeSin",
             "role": "ARAM_MAYHEM",
@@ -4181,28 +4357,6 @@
             "primarySlots": [
                 "Font of Life",
                 "Bone Plating",
-                "Overgrowth"
-            ],
-            "secondaryTree": "Precision",
-            "secondarySlots": [
-                "Legend: Haste",
-                "Triumph"
-            ],
-            "statShards": [
-                "Ability Haste",
-                "Health Scaling",
-                "Health Scaling"
-            ]
-        },
-        "Leona_ARAM_MAYHEM_SAFETY": {
-            "championId": "Leona",
-            "role": "ARAM_MAYHEM",
-            "label": "SAFETY",
-            "primaryTree": "Resolve",
-            "primaryKeystone": "Grasp of the Undying",
-            "primarySlots": [
-                "Font of Life",
-                "Conditioning",
                 "Overgrowth"
             ],
             "secondaryTree": "Precision",
@@ -4248,28 +4402,6 @@
                 "Cheap Shot",
                 "Grisly Mementos",
                 "Treasure Hunter"
-            ],
-            "secondaryTree": "Sorcery",
-            "secondarySlots": [
-                "Celerity",
-                "Nimbus Cloak"
-            ],
-            "statShards": [
-                "Adaptive Force",
-                "Adaptive Force",
-                "Health Scaling"
-            ]
-        },
-        "Lillia_ARAM_MAYHEM_SAFETY": {
-            "championId": "Lillia",
-            "role": "ARAM_MAYHEM",
-            "label": "SAFETY",
-            "primaryTree": "Precision",
-            "primaryKeystone": "Conqueror",
-            "primarySlots": [
-                "Presence of Mind",
-                "Legend: Haste",
-                "Coup de Grace"
             ],
             "secondaryTree": "Sorcery",
             "secondarySlots": [
@@ -4502,6 +4634,28 @@
                 "Health Scaling"
             ]
         },
+        "Lulu_ARAM_MAYHEM_SAFETY": {
+            "championId": "Lulu",
+            "role": "ARAM_MAYHEM",
+            "label": "SAFETY",
+            "primaryTree": "Sorcery",
+            "primaryKeystone": "Summon Aery",
+            "primarySlots": [
+                "Manaflow Band",
+                "Transcendence",
+                "Scorch"
+            ],
+            "secondaryTree": "Resolve",
+            "secondarySlots": [
+                "Font of Life",
+                "Revitalize"
+            ],
+            "statShards": [
+                "Ability Haste",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
         "Lulu_ARAM_MAYHEM_UTILITY": {
             "championId": "Lulu",
             "role": "ARAM_MAYHEM",
@@ -4546,10 +4700,10 @@
                 "Health Scaling"
             ]
         },
-        "Lux_ARAM_MAYHEM_SAFETY": {
+        "Lux_ARAM_MAYHEM_UTILITY": {
             "championId": "Lux",
             "role": "ARAM_MAYHEM",
-            "label": "SAFETY",
+            "label": "UTILITY",
             "primaryTree": "Domination",
             "primaryKeystone": "Dark Harvest",
             "primarySlots": [
@@ -4557,32 +4711,10 @@
                 "Grisly Mementos",
                 "Ultimate Hunter"
             ],
-            "secondaryTree": "Precision",
+            "secondaryTree": "Sorcery",
             "secondarySlots": [
-                "Coup de Grace",
-                "Presence of Mind"
-            ],
-            "statShards": [
-                "Adaptive Force",
-                "Adaptive Force",
-                "Health Scaling"
-            ]
-        },
-        "Lux_ARAM_MAYHEM_UTILITY": {
-            "championId": "Lux",
-            "role": "ARAM_MAYHEM",
-            "label": "UTILITY",
-            "primaryTree": "Sorcery",
-            "primaryKeystone": "Arcane Comet",
-            "primarySlots": [
                 "Manaflow Band",
-                "Transcendence",
-                "Scorch"
-            ],
-            "secondaryTree": "Domination",
-            "secondarySlots": [
-                "Cheap Shot",
-                "Ultimate Hunter"
+                "Transcendence"
             ],
             "statShards": [
                 "Adaptive Force",
@@ -4683,7 +4815,7 @@
             "role": "ARAM_MAYHEM",
             "label": "UTILITY",
             "primaryTree": "Sorcery",
-            "primaryKeystone": "Arcane Comet",
+            "primaryKeystone": "Deathfire Touch",
             "primarySlots": [
                 "Manaflow Band",
                 "Transcendence",
@@ -4986,6 +5118,28 @@
                 "Health Scaling"
             ]
         },
+        "MissFortune_ARAM_MAYHEM_SAFETY": {
+            "championId": "MissFortune",
+            "role": "ARAM_MAYHEM",
+            "label": "SAFETY",
+            "primaryTree": "Precision",
+            "primaryKeystone": "Press the Attack",
+            "primarySlots": [
+                "Presence of Mind",
+                "Legend: Bloodline",
+                "Coup de Grace"
+            ],
+            "secondaryTree": "Domination",
+            "secondarySlots": [
+                "Taste of Blood",
+                "Treasure Hunter"
+            ],
+            "statShards": [
+                "Attack Speed",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
         "MissFortune_ARAM_MAYHEM_UTILITY": {
             "championId": "MissFortune",
             "role": "ARAM_MAYHEM",
@@ -5012,6 +5166,28 @@
             "championId": "MonkeyKing",
             "role": "ARAM_MAYHEM",
             "label": "DAMAGE",
+            "primaryTree": "Precision",
+            "primaryKeystone": "Conqueror",
+            "primarySlots": [
+                "Triumph",
+                "Legend: Haste",
+                "Coup de Grace"
+            ],
+            "secondaryTree": "Domination",
+            "secondarySlots": [
+                "Sudden Impact",
+                "Treasure Hunter"
+            ],
+            "statShards": [
+                "Attack Speed",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
+        "MonkeyKing_ARAM_MAYHEM_SAFETY": {
+            "championId": "MonkeyKing",
+            "role": "ARAM_MAYHEM",
+            "label": "SAFETY",
             "primaryTree": "Precision",
             "primaryKeystone": "Conqueror",
             "primarySlots": [
@@ -5298,21 +5474,21 @@
             "championId": "Nasus",
             "role": "ARAM_MAYHEM",
             "label": "SAFETY",
-            "primaryTree": "Precision",
-            "primaryKeystone": "Fleet Footwork",
+            "primaryTree": "Resolve",
+            "primaryKeystone": "Grasp of the Undying",
             "primarySlots": [
-                "Triumph",
-                "Legend: Haste",
-                "Last Stand"
+                "Font of Life",
+                "Conditioning",
+                "Overgrowth"
             ],
-            "secondaryTree": "Resolve",
+            "secondaryTree": "Precision",
             "secondarySlots": [
-                "Second Wind",
-                "Unflinching"
+                "Legend: Haste",
+                "Triumph"
             ],
             "statShards": [
                 "Ability Haste",
-                "Health Scaling",
+                "Adaptive Force",
                 "Health Scaling"
             ]
         },
@@ -5360,24 +5536,46 @@
                 "Health Scaling"
             ]
         },
+        "Nautilus_ARAM_MAYHEM_SAFETY": {
+            "championId": "Nautilus",
+            "role": "ARAM_MAYHEM",
+            "label": "SAFETY",
+            "primaryTree": "Resolve",
+            "primaryKeystone": "Grasp of the Undying",
+            "primarySlots": [
+                "Shield Bash",
+                "Conditioning",
+                "Overgrowth"
+            ],
+            "secondaryTree": "Precision",
+            "secondarySlots": [
+                "Legend: Haste",
+                "Triumph"
+            ],
+            "statShards": [
+                "Ability Haste",
+                "Health Scaling",
+                "Health Scaling"
+            ]
+        },
         "Nautilus_ARAM_MAYHEM_UTILITY": {
             "championId": "Nautilus",
             "role": "ARAM_MAYHEM",
             "label": "UTILITY",
-            "primaryTree": "Inspiration",
-            "primaryKeystone": "Glacial Augment",
+            "primaryTree": "Resolve",
+            "primaryKeystone": "Aftershock",
             "primarySlots": [
-                "Hextech Flashtraption",
-                "Biscuit Delivery",
-                "Cosmic Insight"
-            ],
-            "secondaryTree": "Resolve",
-            "secondarySlots": [
+                "Shield Bash",
                 "Bone Plating",
-                "Unflinching"
+                "Overgrowth"
+            ],
+            "secondaryTree": "Precision",
+            "secondarySlots": [
+                "Legend: Haste",
+                "Triumph"
             ],
             "statShards": [
-                "Attack Speed",
+                "Ability Haste",
                 "Health Scaling",
                 "Health Scaling"
             ]
@@ -5668,6 +5866,28 @@
                 "Health Scaling"
             ]
         },
+        "Nunu_ARAM_MAYHEM_SAFETY": {
+            "championId": "Nunu",
+            "role": "ARAM_MAYHEM",
+            "label": "SAFETY",
+            "primaryTree": "Sorcery",
+            "primaryKeystone": "Stormraider's Surge",
+            "primarySlots": [
+                "Nimbus Cloak",
+                "Celerity",
+                "Scorch"
+            ],
+            "secondaryTree": "Precision",
+            "secondarySlots": [
+                "Legend: Haste",
+                "Triumph"
+            ],
+            "statShards": [
+                "Attack Speed",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
         "Nunu_ARAM_MAYHEM_UTILITY": {
             "championId": "Nunu",
             "role": "ARAM_MAYHEM",
@@ -5892,6 +6112,28 @@
             "championId": "Pantheon",
             "role": "ARAM_MAYHEM",
             "label": "DAMAGE",
+            "primaryTree": "Precision",
+            "primaryKeystone": "Conqueror",
+            "primarySlots": [
+                "Triumph",
+                "Legend: Haste",
+                "Coup de Grace"
+            ],
+            "secondaryTree": "Domination",
+            "secondarySlots": [
+                "Taste of Blood",
+                "Treasure Hunter"
+            ],
+            "statShards": [
+                "Adaptive Force",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
+        "Pantheon_ARAM_MAYHEM_SAFETY": {
+            "championId": "Pantheon",
+            "role": "ARAM_MAYHEM",
+            "label": "SAFETY",
             "primaryTree": "Precision",
             "primaryKeystone": "Conqueror",
             "primarySlots": [
@@ -6152,28 +6394,6 @@
                 "Health Scaling"
             ]
         },
-        "Quinn_ARAM_MAYHEM_SAFETY": {
-            "championId": "Quinn",
-            "role": "ARAM_MAYHEM",
-            "label": "SAFETY",
-            "primaryTree": "Precision",
-            "primaryKeystone": "Press the Attack",
-            "primarySlots": [
-                "Triumph",
-                "Legend: Alacrity",
-                "Coup de Grace"
-            ],
-            "secondaryTree": "Domination",
-            "secondarySlots": [
-                "Taste of Blood",
-                "Treasure Hunter"
-            ],
-            "statShards": [
-                "Attack Speed",
-                "Adaptive Force",
-                "Health Scaling"
-            ]
-        },
         "Quinn_ARAM_MAYHEM_UTILITY": {
             "championId": "Quinn",
             "role": "ARAM_MAYHEM",
@@ -6245,7 +6465,7 @@
             "role": "ARAM_MAYHEM",
             "label": "UTILITY",
             "primaryTree": "Resolve",
-            "primaryKeystone": "Aftershock",
+            "primaryKeystone": "Guardian",
             "primarySlots": [
                 "Font of Life",
                 "Bone Plating",
@@ -6376,17 +6596,17 @@
             "championId": "RekSai",
             "role": "ARAM_MAYHEM",
             "label": "UTILITY",
-            "primaryTree": "Domination",
-            "primaryKeystone": "Hail of Blades",
+            "primaryTree": "Precision",
+            "primaryKeystone": "Conqueror",
             "primarySlots": [
-                "Cheap Shot",
-                "Grisly Mementos",
-                "Treasure Hunter"
+                "Triumph",
+                "Legend: Alacrity",
+                "Coup de Grace"
             ],
-            "secondaryTree": "Precision",
+            "secondaryTree": "Domination",
             "secondarySlots": [
-                "Coup de Grace",
-                "Triumph"
+                "Taste of Blood",
+                "Treasure Hunter"
             ],
             "statShards": [
                 "Attack Speed",
@@ -6400,6 +6620,28 @@
             "label": "DAMAGE",
             "primaryTree": "Resolve",
             "primaryKeystone": "Aftershock",
+            "primarySlots": [
+                "Font of Life",
+                "Conditioning",
+                "Overgrowth"
+            ],
+            "secondaryTree": "Precision",
+            "secondarySlots": [
+                "Legend: Haste",
+                "Triumph"
+            ],
+            "statShards": [
+                "Ability Haste",
+                "Health Scaling",
+                "Health Scaling"
+            ]
+        },
+        "Rell_ARAM_MAYHEM_SAFETY": {
+            "championId": "Rell",
+            "role": "ARAM_MAYHEM",
+            "label": "SAFETY",
+            "primaryTree": "Resolve",
+            "primaryKeystone": "Grasp of the Undying",
             "primarySlots": [
                 "Font of Life",
                 "Conditioning",
@@ -6460,6 +6702,28 @@
                 "Health Scaling"
             ]
         },
+        "Renata_ARAM_MAYHEM_SAFETY": {
+            "championId": "Renata",
+            "role": "ARAM_MAYHEM",
+            "label": "SAFETY",
+            "primaryTree": "Sorcery",
+            "primaryKeystone": "Summon Aery",
+            "primarySlots": [
+                "Manaflow Band",
+                "Transcendence",
+                "Gathering Storm"
+            ],
+            "secondaryTree": "Domination",
+            "secondarySlots": [
+                "Cheap Shot",
+                "Ultimate Hunter"
+            ],
+            "statShards": [
+                "Ability Haste",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
         "Renata_ARAM_MAYHEM_UTILITY": {
             "championId": "Renata",
             "role": "ARAM_MAYHEM",
@@ -6486,6 +6750,28 @@
             "championId": "Renekton",
             "role": "ARAM_MAYHEM",
             "label": "DAMAGE",
+            "primaryTree": "Precision",
+            "primaryKeystone": "Conqueror",
+            "primarySlots": [
+                "Triumph",
+                "Legend: Haste",
+                "Last Stand"
+            ],
+            "secondaryTree": "Domination",
+            "secondarySlots": [
+                "Taste of Blood",
+                "Treasure Hunter"
+            ],
+            "statShards": [
+                "Adaptive Force",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
+        "Renekton_ARAM_MAYHEM_SAFETY": {
+            "championId": "Renekton",
+            "role": "ARAM_MAYHEM",
+            "label": "SAFETY",
             "primaryTree": "Precision",
             "primaryKeystone": "Conqueror",
             "primarySlots": [
@@ -6548,12 +6834,34 @@
                 "Health Scaling"
             ]
         },
+        "Rengar_ARAM_MAYHEM_SAFETY": {
+            "championId": "Rengar",
+            "role": "ARAM_MAYHEM",
+            "label": "SAFETY",
+            "primaryTree": "Domination",
+            "primaryKeystone": "Electrocute",
+            "primarySlots": [
+                "Sudden Impact",
+                "Grisly Mementos",
+                "Treasure Hunter"
+            ],
+            "secondaryTree": "Precision",
+            "secondarySlots": [
+                "Coup de Grace",
+                "Triumph"
+            ],
+            "statShards": [
+                "Adaptive Force",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
         "Rengar_ARAM_MAYHEM_UTILITY": {
             "championId": "Rengar",
             "role": "ARAM_MAYHEM",
             "label": "UTILITY",
             "primaryTree": "Domination",
-            "primaryKeystone": "Dark Harvest",
+            "primaryKeystone": "Electrocute",
             "primarySlots": [
                 "Sudden Impact",
                 "Grisly Mementos",
@@ -6625,10 +6933,10 @@
                 "Legend: Haste",
                 "Last Stand"
             ],
-            "secondaryTree": "Sorcery",
+            "secondaryTree": "Domination",
             "secondarySlots": [
-                "Gathering Storm",
-                "Transcendence"
+                "Taste of Blood",
+                "Treasure Hunter"
             ],
             "statShards": [
                 "Adaptive Force",
@@ -6717,28 +7025,6 @@
             "secondarySlots": [
                 "Coup de Grace",
                 "Presence of Mind"
-            ],
-            "statShards": [
-                "Adaptive Force",
-                "Adaptive Force",
-                "Health Scaling"
-            ]
-        },
-        "Ryze_ARAM_MAYHEM_SAFETY": {
-            "championId": "Ryze",
-            "role": "ARAM_MAYHEM",
-            "label": "SAFETY",
-            "primaryTree": "Precision",
-            "primaryKeystone": "Conqueror",
-            "primarySlots": [
-                "Presence of Mind",
-                "Legend: Haste",
-                "Coup de Grace"
-            ],
-            "secondaryTree": "Sorcery",
-            "secondarySlots": [
-                "Manaflow Band",
-                "Transcendence"
             ],
             "statShards": [
                 "Adaptive Force",
@@ -6889,13 +7175,13 @@
                 "Conditioning",
                 "Overgrowth"
             ],
-            "secondaryTree": "Domination",
+            "secondaryTree": "Precision",
             "secondarySlots": [
-                "Cheap Shot",
-                "Ultimate Hunter"
+                "Legend: Haste",
+                "Triumph"
             ],
             "statShards": [
-                "Ability Haste",
+                "Attack Speed",
                 "Health Scaling",
                 "Health Scaling"
             ]
@@ -7164,32 +7450,32 @@
                 "Health Scaling"
             ]
         },
-        "Shen_ARAM_MAYHEM_UTILITY": {
-            "championId": "Shen",
-            "role": "ARAM_MAYHEM",
-            "label": "UTILITY",
-            "primaryTree": "Resolve",
-            "primaryKeystone": "Grasp of the Undying",
-            "primarySlots": [
-                "Shield Bash",
-                "Second Wind",
-                "Revitalize"
-            ],
-            "secondaryTree": "Domination",
-            "secondarySlots": [
-                "Cheap Shot",
-                "Ultimate Hunter"
-            ],
-            "statShards": [
-                "Attack Speed",
-                "Adaptive Force",
-                "Health Scaling"
-            ]
-        },
         "Shyvana_ARAM_MAYHEM_DAMAGE": {
             "championId": "Shyvana",
             "role": "ARAM_MAYHEM",
             "label": "DAMAGE",
+            "primaryTree": "Domination",
+            "primaryKeystone": "Dark Harvest",
+            "primarySlots": [
+                "Sudden Impact",
+                "Grisly Mementos",
+                "Treasure Hunter"
+            ],
+            "secondaryTree": "Precision",
+            "secondarySlots": [
+                "Coup de Grace",
+                "Triumph"
+            ],
+            "statShards": [
+                "Adaptive Force",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
+        "Shyvana_ARAM_MAYHEM_SAFETY": {
+            "championId": "Shyvana",
+            "role": "ARAM_MAYHEM",
+            "label": "SAFETY",
             "primaryTree": "Domination",
             "primaryKeystone": "Dark Harvest",
             "primarySlots": [
@@ -7252,10 +7538,10 @@
                 "Health Scaling"
             ]
         },
-        "Singed_ARAM_MAYHEM_SAFETY": {
+        "Singed_ARAM_MAYHEM_UTILITY": {
             "championId": "Singed",
             "role": "ARAM_MAYHEM",
-            "label": "SAFETY",
+            "label": "UTILITY",
             "primaryTree": "Resolve",
             "primaryKeystone": "Aftershock",
             "primarySlots": [
@@ -7267,28 +7553,6 @@
             "secondarySlots": [
                 "Legend: Haste",
                 "Presence of Mind"
-            ],
-            "statShards": [
-                "Adaptive Force",
-                "Adaptive Force",
-                "Health Scaling"
-            ]
-        },
-        "Singed_ARAM_MAYHEM_UTILITY": {
-            "championId": "Singed",
-            "role": "ARAM_MAYHEM",
-            "label": "UTILITY",
-            "primaryTree": "Precision",
-            "primaryKeystone": "Conqueror",
-            "primarySlots": [
-                "Triumph",
-                "Legend: Haste",
-                "Last Stand"
-            ],
-            "secondaryTree": "Sorcery",
-            "secondarySlots": [
-                "Celerity",
-                "Nimbus Cloak"
             ],
             "statShards": [
                 "Adaptive Force",
@@ -7318,12 +7582,34 @@
                 "Health Scaling"
             ]
         },
+        "Sion_ARAM_MAYHEM_SAFETY": {
+            "championId": "Sion",
+            "role": "ARAM_MAYHEM",
+            "label": "SAFETY",
+            "primaryTree": "Resolve",
+            "primaryKeystone": "Aftershock",
+            "primarySlots": [
+                "Demolish",
+                "Conditioning",
+                "Overgrowth"
+            ],
+            "secondaryTree": "Precision",
+            "secondarySlots": [
+                "Legend: Haste",
+                "Triumph"
+            ],
+            "statShards": [
+                "Attack Speed",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
         "Sion_ARAM_MAYHEM_UTILITY": {
             "championId": "Sion",
             "role": "ARAM_MAYHEM",
             "label": "UTILITY",
             "primaryTree": "Resolve",
-            "primaryKeystone": "Aftershock",
+            "primaryKeystone": "Grasp of the Undying",
             "primarySlots": [
                 "Demolish",
                 "Conditioning",
@@ -7490,6 +7776,28 @@
             ],
             "statShards": [
                 "Adaptive Force",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
+        "Smolder_ARAM_MAYHEM_SAFETY": {
+            "championId": "Smolder",
+            "role": "ARAM_MAYHEM",
+            "label": "SAFETY",
+            "primaryTree": "Precision",
+            "primaryKeystone": "Press the Attack",
+            "primarySlots": [
+                "Presence of Mind",
+                "Legend: Bloodline",
+                "Cut Down"
+            ],
+            "secondaryTree": "Domination",
+            "secondarySlots": [
+                "Cheap Shot",
+                "Ultimate Hunter"
+            ],
+            "statShards": [
+                "Attack Speed",
                 "Adaptive Force",
                 "Health Scaling"
             ]
@@ -7853,14 +8161,14 @@
             "primaryTree": "Resolve",
             "primaryKeystone": "Grasp of the Undying",
             "primarySlots": [
-                "Font of Life",
-                "Conditioning",
+                "Shield Bash",
+                "Second Wind",
                 "Overgrowth"
             ],
-            "secondaryTree": "Domination",
+            "secondaryTree": "Precision",
             "secondarySlots": [
-                "Cheap Shot",
-                "Ultimate Hunter"
+                "Legend: Haste",
+                "Triumph"
             ],
             "statShards": [
                 "Attack Speed",
@@ -8225,7 +8533,7 @@
             "role": "ARAM_MAYHEM",
             "label": "UTILITY",
             "primaryTree": "Precision",
-            "primaryKeystone": "Lethal Tempo",
+            "primaryKeystone": "Press the Attack",
             "primarySlots": [
                 "Triumph",
                 "Legend: Alacrity",
@@ -8290,17 +8598,17 @@
             "championId": "Trundle",
             "role": "ARAM_MAYHEM",
             "label": "UTILITY",
-            "primaryTree": "Inspiration",
-            "primaryKeystone": "Glacial Augment",
+            "primaryTree": "Precision",
+            "primaryKeystone": "Press the Attack",
             "primarySlots": [
-                "Magical Footwear",
-                "Time Warp Tonic",
-                "Approach Velocity"
+                "Triumph",
+                "Legend: Alacrity",
+                "Last Stand"
             ],
-            "secondaryTree": "Precision",
+            "secondaryTree": "Resolve",
             "secondarySlots": [
-                "Legend: Haste",
-                "Triumph"
+                "Conditioning",
+                "Revitalize"
             ],
             "statShards": [
                 "Attack Speed",
@@ -8484,24 +8792,46 @@
                 "Health Scaling"
             ]
         },
+        "Udyr_ARAM_MAYHEM_SAFETY": {
+            "championId": "Udyr",
+            "role": "ARAM_MAYHEM",
+            "label": "SAFETY",
+            "primaryTree": "Resolve",
+            "primaryKeystone": "Grasp of the Undying",
+            "primarySlots": [
+                "Shield Bash",
+                "Conditioning",
+                "Overgrowth"
+            ],
+            "secondaryTree": "Precision",
+            "secondarySlots": [
+                "Legend: Haste",
+                "Triumph"
+            ],
+            "statShards": [
+                "Ability Haste",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
         "Udyr_ARAM_MAYHEM_UTILITY": {
             "championId": "Udyr",
             "role": "ARAM_MAYHEM",
             "label": "UTILITY",
-            "primaryTree": "Precision",
-            "primaryKeystone": "Conqueror",
+            "primaryTree": "Sorcery",
+            "primaryKeystone": "Deathfire Touch",
             "primarySlots": [
-                "Triumph",
-                "Legend: Haste",
-                "Last Stand"
+                "Axiom Arcanist",
+                "Transcendence",
+                "Scorch"
             ],
-            "secondaryTree": "Resolve",
+            "secondaryTree": "Precision",
             "secondarySlots": [
-                "Conditioning",
-                "Unflinching"
+                "Presence of Mind",
+                "Coup de Grace"
             ],
             "statShards": [
-                "Attack Speed",
+                "Adaptive Force",
                 "Adaptive Force",
                 "Health Scaling"
             ]
@@ -8572,12 +8902,34 @@
                 "Health Scaling"
             ]
         },
+        "Varus_ARAM_MAYHEM_SAFETY": {
+            "championId": "Varus",
+            "role": "ARAM_MAYHEM",
+            "label": "SAFETY",
+            "primaryTree": "Precision",
+            "primaryKeystone": "Press the Attack",
+            "primarySlots": [
+                "Presence of Mind",
+                "Legend: Bloodline",
+                "Coup de Grace"
+            ],
+            "secondaryTree": "Domination",
+            "secondarySlots": [
+                "Taste of Blood",
+                "Treasure Hunter"
+            ],
+            "statShards": [
+                "Attack Speed",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
         "Varus_ARAM_MAYHEM_UTILITY": {
             "championId": "Varus",
             "role": "ARAM_MAYHEM",
             "label": "UTILITY",
             "primaryTree": "Precision",
-            "primaryKeystone": "Press the Attack",
+            "primaryKeystone": "Lethal Tempo",
             "primarySlots": [
                 "Presence of Mind",
                 "Legend: Bloodline",
@@ -8759,10 +9111,10 @@
                 "Grisly Mementos",
                 "Ultimate Hunter"
             ],
-            "secondaryTree": "Precision",
+            "secondaryTree": "Sorcery",
             "secondarySlots": [
-                "Coup de Grace",
-                "Presence of Mind"
+                "Manaflow Band",
+                "Transcendence"
             ],
             "statShards": [
                 "Adaptive Force",
@@ -8792,6 +9144,28 @@
                 "Health Scaling"
             ]
         },
+        "Vex_ARAM_MAYHEM_SAFETY": {
+            "championId": "Vex",
+            "role": "ARAM_MAYHEM",
+            "label": "SAFETY",
+            "primaryTree": "Domination",
+            "primaryKeystone": "Electrocute",
+            "primarySlots": [
+                "Taste of Blood",
+                "Grisly Mementos",
+                "Ultimate Hunter"
+            ],
+            "secondaryTree": "Sorcery",
+            "secondarySlots": [
+                "Manaflow Band",
+                "Transcendence"
+            ],
+            "statShards": [
+                "Attack Speed",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
         "Vex_ARAM_MAYHEM_UTILITY": {
             "championId": "Vex",
             "role": "ARAM_MAYHEM",
@@ -8803,10 +9177,10 @@
                 "Grisly Mementos",
                 "Ultimate Hunter"
             ],
-            "secondaryTree": "Precision",
+            "secondaryTree": "Sorcery",
             "secondarySlots": [
-                "Coup de Grace",
-                "Presence of Mind"
+                "Manaflow Band",
+                "Transcendence"
             ],
             "statShards": [
                 "Adaptive Force",
@@ -8946,10 +9320,10 @@
                 "Health Scaling"
             ]
         },
-        "Viktor_ARAM_MAYHEM_SAFETY": {
+        "Viktor_ARAM_MAYHEM_UTILITY": {
             "championId": "Viktor",
             "role": "ARAM_MAYHEM",
-            "label": "SAFETY",
+            "label": "UTILITY",
             "primaryTree": "Sorcery",
             "primaryKeystone": "Arcane Comet",
             "primarySlots": [
@@ -8968,32 +9342,32 @@
                 "Health Scaling"
             ]
         },
-        "Viktor_ARAM_MAYHEM_UTILITY": {
-            "championId": "Viktor",
-            "role": "ARAM_MAYHEM",
-            "label": "UTILITY",
-            "primaryTree": "Domination",
-            "primaryKeystone": "Dark Harvest",
-            "primarySlots": [
-                "Taste of Blood",
-                "Grisly Mementos",
-                "Treasure Hunter"
-            ],
-            "secondaryTree": "Precision",
-            "secondarySlots": [
-                "Coup de Grace",
-                "Presence of Mind"
-            ],
-            "statShards": [
-                "Adaptive Force",
-                "Adaptive Force",
-                "Health Scaling"
-            ]
-        },
         "Vladimir_ARAM_MAYHEM_DAMAGE": {
             "championId": "Vladimir",
             "role": "ARAM_MAYHEM",
             "label": "DAMAGE",
+            "primaryTree": "Sorcery",
+            "primaryKeystone": "Stormraider's Surge",
+            "primarySlots": [
+                "Nimbus Cloak",
+                "Transcendence",
+                "Gathering Storm"
+            ],
+            "secondaryTree": "Domination",
+            "secondarySlots": [
+                "Taste of Blood",
+                "Treasure Hunter"
+            ],
+            "statShards": [
+                "Ability Haste",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
+        "Vladimir_ARAM_MAYHEM_SAFETY": {
+            "championId": "Vladimir",
+            "role": "ARAM_MAYHEM",
+            "label": "SAFETY",
             "primaryTree": "Domination",
             "primaryKeystone": "Dark Harvest",
             "primarySlots": [
@@ -9126,17 +9500,17 @@
             "championId": "Warwick",
             "role": "ARAM_MAYHEM",
             "label": "UTILITY",
-            "primaryTree": "Precision",
-            "primaryKeystone": "Conqueror",
+            "primaryTree": "Resolve",
+            "primaryKeystone": "Grasp of the Undying",
             "primarySlots": [
-                "Triumph",
-                "Legend: Haste",
-                "Last Stand"
+                "Font of Life",
+                "Conditioning",
+                "Overgrowth"
             ],
-            "secondaryTree": "Domination",
+            "secondaryTree": "Precision",
             "secondarySlots": [
-                "Taste of Blood",
-                "Treasure Hunter"
+                "Legend: Haste",
+                "Triumph"
             ],
             "statShards": [
                 "Attack Speed",
@@ -9276,10 +9650,10 @@
                 "Health Scaling"
             ]
         },
-        "XinZhao_ARAM_MAYHEM_SAFETY": {
+        "XinZhao_ARAM_MAYHEM_UTILITY": {
             "championId": "XinZhao",
             "role": "ARAM_MAYHEM",
-            "label": "SAFETY",
+            "label": "UTILITY",
             "primaryTree": "Domination",
             "primaryKeystone": "Hail of Blades",
             "primarySlots": [
@@ -9291,28 +9665,6 @@
             "secondarySlots": [
                 "Coup de Grace",
                 "Triumph"
-            ],
-            "statShards": [
-                "Attack Speed",
-                "Adaptive Force",
-                "Health Scaling"
-            ]
-        },
-        "XinZhao_ARAM_MAYHEM_UTILITY": {
-            "championId": "XinZhao",
-            "role": "ARAM_MAYHEM",
-            "label": "UTILITY",
-            "primaryTree": "Precision",
-            "primaryKeystone": "Conqueror",
-            "primarySlots": [
-                "Triumph",
-                "Legend: Alacrity",
-                "Coup de Grace"
-            ],
-            "secondaryTree": "Domination",
-            "secondarySlots": [
-                "Sudden Impact",
-                "Treasure Hunter"
             ],
             "statShards": [
                 "Attack Speed",
@@ -9347,7 +9699,7 @@
             "role": "ARAM_MAYHEM",
             "label": "UTILITY",
             "primaryTree": "Precision",
-            "primaryKeystone": "Fleet Footwork",
+            "primaryKeystone": "Conqueror",
             "primarySlots": [
                 "Triumph",
                 "Legend: Alacrity",
@@ -9456,17 +9808,17 @@
             "championId": "Yorick",
             "role": "ARAM_MAYHEM",
             "label": "UTILITY",
-            "primaryTree": "Precision",
-            "primaryKeystone": "Conqueror",
+            "primaryTree": "Resolve",
+            "primaryKeystone": "Grasp of the Undying",
             "primarySlots": [
-                "Triumph",
-                "Legend: Bloodline",
-                "Last Stand"
+                "Font of Life",
+                "Conditioning",
+                "Overgrowth"
             ],
-            "secondaryTree": "Resolve",
+            "secondaryTree": "Precision",
             "secondarySlots": [
-                "Bone Plating",
-                "Demolish"
+                "Legend: Haste",
+                "Triumph"
             ],
             "statShards": [
                 "Attack Speed",
@@ -9478,6 +9830,28 @@
             "championId": "Yunara",
             "role": "ARAM_MAYHEM",
             "label": "DAMAGE",
+            "primaryTree": "Precision",
+            "primaryKeystone": "Lethal Tempo",
+            "primarySlots": [
+                "Presence of Mind",
+                "Legend: Alacrity",
+                "Coup de Grace"
+            ],
+            "secondaryTree": "Domination",
+            "secondarySlots": [
+                "Taste of Blood",
+                "Ultimate Hunter"
+            ],
+            "statShards": [
+                "Attack Speed",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
+        "Yunara_ARAM_MAYHEM_SAFETY": {
+            "championId": "Yunara",
+            "role": "ARAM_MAYHEM",
+            "label": "SAFETY",
             "primaryTree": "Precision",
             "primaryKeystone": "Lethal Tempo",
             "primarySlots": [
@@ -9592,13 +9966,13 @@
             "primaryKeystone": "Conqueror",
             "primarySlots": [
                 "Triumph",
-                "Legend: Haste",
+                "Legend: Bloodline",
                 "Coup de Grace"
             ],
-            "secondaryTree": "Resolve",
+            "secondaryTree": "Domination",
             "secondarySlots": [
-                "Bone Plating",
-                "Revitalize"
+                "Taste of Blood",
+                "Treasure Hunter"
             ],
             "statShards": [
                 "Attack Speed",
@@ -9660,28 +10034,6 @@
                 "Font of Life",
                 "Conditioning",
                 "Revitalize"
-            ],
-            "secondaryTree": "Precision",
-            "secondarySlots": [
-                "Legend: Haste",
-                "Triumph"
-            ],
-            "statShards": [
-                "Ability Haste",
-                "Health Scaling",
-                "Health Scaling"
-            ]
-        },
-        "Zac_ARAM_MAYHEM_SAFETY": {
-            "championId": "Zac",
-            "role": "ARAM_MAYHEM",
-            "label": "SAFETY",
-            "primaryTree": "Resolve",
-            "primaryKeystone": "Grasp of the Undying",
-            "primarySlots": [
-                "Font of Life",
-                "Conditioning",
-                "Overgrowth"
             ],
             "secondaryTree": "Precision",
             "secondarySlots": [
@@ -9918,28 +10270,6 @@
             "championId": "Zilean",
             "role": "ARAM_MAYHEM",
             "label": "DAMAGE",
-            "primaryTree": "Sorcery",
-            "primaryKeystone": "Arcane Comet",
-            "primarySlots": [
-                "Manaflow Band",
-                "Transcendence",
-                "Scorch"
-            ],
-            "secondaryTree": "Precision",
-            "secondarySlots": [
-                "Coup de Grace",
-                "Presence of Mind"
-            ],
-            "statShards": [
-                "Adaptive Force",
-                "Adaptive Force",
-                "Health Scaling"
-            ]
-        },
-        "Zilean_ARAM_MAYHEM_SAFETY": {
-            "championId": "Zilean",
-            "role": "ARAM_MAYHEM",
-            "label": "SAFETY",
             "primaryTree": "Domination",
             "primaryKeystone": "Dark Harvest",
             "primarySlots": [
@@ -9951,6 +10281,28 @@
             "secondarySlots": [
                 "Manaflow Band",
                 "Transcendence"
+            ],
+            "statShards": [
+                "Adaptive Force",
+                "Adaptive Force",
+                "Health Scaling"
+            ]
+        },
+        "Zilean_ARAM_MAYHEM_SAFETY": {
+            "championId": "Zilean",
+            "role": "ARAM_MAYHEM",
+            "label": "SAFETY",
+            "primaryTree": "Sorcery",
+            "primaryKeystone": "Arcane Comet",
+            "primarySlots": [
+                "Manaflow Band",
+                "Transcendence",
+                "Scorch"
+            ],
+            "secondaryTree": "Precision",
+            "secondarySlots": [
+                "Coup de Grace",
+                "Presence of Mind"
             ],
             "statShards": [
                 "Adaptive Force",
@@ -10079,10 +10431,10 @@
                 "Grisly Mementos",
                 "Ultimate Hunter"
             ],
-            "secondaryTree": "Sorcery",
+            "secondaryTree": "Precision",
             "secondarySlots": [
-                "Manaflow Band",
-                "Transcendence"
+                "Coup de Grace",
+                "Presence of Mind"
             ],
             "statShards": [
                 "Adaptive Force",

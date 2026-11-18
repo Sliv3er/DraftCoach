@@ -1,9 +1,9 @@
 {
     "meta": {
-        "patch": "16.22",
+        "patch": "16.23",
         "source": "mobalytics-gql+cdragon",
-        "generatedAt": "2026-11-04T00:05:21.293Z",
-        "buildHash": "moba-modes-1793750721293",
+        "generatedAt": "2026-11-18T00:06:39.831Z",
+        "buildHash": "moba-modes-1794960399831",
         "stats": {
             "champions": 173,
             "aramBuilds": 173,

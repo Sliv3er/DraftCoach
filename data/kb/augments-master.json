@@ -1,7 +1,7 @@
 {
-    "patch": "16.22",
+    "patch": "16.23",
     "source": "communitydragon-arena",
-    "generatedAt": "2026-11-04T00:05:21.293Z",
+    "generatedAt": "2026-11-18T00:06:39.831Z",
     "augments": [
         {
             "id": 404,

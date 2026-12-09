@@ -1,14 +1,14 @@
 {
-  "patch": "16.23",
-  "generatedAt": "2026-11-18T00:06:40.254Z",
-  "champCount": 859,
+  "patch": "16.24",
+  "generatedAt": "2026-12-09T00:05:07.303Z",
+  "champCount": 0,
   "modes": {
-    "sr": 859,
+    "sr": 0,
     "aram": 173,
     "aramMayhem": 173,
     "augmentChampions": 0
   },
-  "qcPassed": 859,
+  "qcPassed": 0,
   "qcFailed": 0,
   "source": "ugg-auto-sync"
 }
